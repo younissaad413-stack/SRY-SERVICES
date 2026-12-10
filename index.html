@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب SRY للخدمات العامة وأعمال الصيانة والتشطيبات | تحت إدارة أبو سعد</title>
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خط Cairo العربي الاحترافي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- تحميل أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#091824',
+                            900: '#0F2537',
+                            800: '#16324F',
+                            700: '#1E4368',
+                        },
+                        gold: {
+                            300: '#E5CD96',
+                            400: '#D4B475',
+                            500: '#C5A059',
+                            600: '#A8843E',
+                        },
+                        cream: '#F8F9FA'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #F8F9FA;
+            color: #0F2537;
+        }
+        .luxury-pattern {
+            background-color: #0F2537;
+            background-image: radial-gradient(rgba(197, 160, 89, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #E5CD96 0%, #C5A059 50%, #A8843E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px -10px rgba(15, 37, 55, 0.12);
+        }
+    </style>
+</head>
+<body class="antialiased pb-20 md:pb-0">
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/20 shadow-md">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 font-black text-lg shadow-inner">
+                    SRY
+                </div>
+                <div>
+                    <h1 class="text-white font-bold text-base sm:text-lg leading-tight">مكتب SRY</h1>
+                    <p class="text-gold-400 text-xs font-medium">تحت إدارة أبو سعد</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <a href="https://wa.me/201286498606" target="_blank" rel="noopener noreferrer"
+                   class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>واتساب</span>
+                </a>
+                <a href="tel:+201031629636"
+                   class="bg-gold-500 hover:bg-gold-400 text-navy-950 text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition shadow-sm">
+                    <i class="fa-solid fa-phone text-xs"></i>
+                    <span>اتصال</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <header class="luxury-pattern text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-transparent to-navy-900/95"></div>
+        <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16 relative z-10 text-center">
+            <!-- شارة الإدارة -->
+            <div class="inline-flex items-center gap-2 bg-navy-800/90 border border-gold-500/40 rounded-full px-4 py-1.5 mb-5 shadow-sm">
+                <i class="fa-solid fa-crown text-gold-400 text-xs"></i>
+                <span class="text-gold-300 text-xs sm:text-sm font-semibold tracking-wide">تحت إدارة أبو سعد</span>
+            </div>
+
+            <!-- اسم المكتب والعنوان -->
+            <h2 class="text-3xl sm:text-5xl font-black mb-3 tracking-tight">
+                مكتب <span class="gold-gradient-text">SRY</span>
+            </h2>
+            <p class="text-lg sm:text-2xl font-bold text-slate-100 mb-4">
+                للخدمات العامة وأعمال الصيانة والتشطيبات
+            </p>
+            <p class="max-w-2xl mx-auto text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+                حلول متكاملة لصيانة ونظافة المنازل، الفلل، والشاليهات بأعلى معايير الدقة، الالتزام، والمتابعة الميدانية المستمرة لراحتك التامة.
+            </p>
+
+            <!-- أزرار التواصل السريع -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
+                <a href="https://wa.me/201286498606?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%B3%D8%B9%D8%AF%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%83%D8%AA%D8%A8%20SRY"
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-3.5 rounded-2xl flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-950/40 transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>تواصل واتساب: 01286498606</span>
+                </a>
+                <a href="tel:+201031629636"
+                   class="w-full sm:w-auto bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 font-extrabold px-7 py-3.5 rounded-2xl flex items-center justify-center gap-2.5 shadow-lg shadow-navy-950/50 transition transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                    <span>اتصال مباشر: 01031629636</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الخدمات المتكاملة -->
+    <section id="services" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+        <div class="text-center mb-10">
+            <span class="text-gold-600 font-bold text-xs sm:text-sm uppercase tracking-wider">ماذا نقدم لك؟</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">خدمات مكتب SRY المتكاملة</h3>
+            <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+            <!-- خدمة 1: الصيانة والتشطيبات -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/90 hover:border-gold-500/60 card-hover relative overflow-hidden">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 text-xl shadow-sm">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg sm:text-xl font-bold text-navy-900 mb-2">أعمال الصيانة والتشطيبات</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            صيانة عامة شاملة، إصلاحات السباكة والكهرباء والأعطال المنزلية، ومتابعة وتنفيذ أعمال التشطيبات بأيدي فنيين محترفين وتحت إشراف مباشر.
+                        </p>
+                        <a href="https://wa.me/201286498606?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600 transition">
+                            <span>اطلب الخدمة الآن</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خدمة 2: النظافة وتنظيف البيوت -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/90 hover:border-gold-500/60 card-hover relative overflow-hidden">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 text-xl shadow-sm">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg sm:text-xl font-bold text-navy-900 mb-2">النظافة وتنظيف البيوت</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            تنظيف عميق ومنتظم للمنازل، الشقق، الفلل، والشاليهات قبل وبعد السفر أو الاستلام، مع الاهتمام بأدق التفاصيل والالتزام الكامل بالمواعيد.
+                        </p>
+                        <a href="https://wa.me/201286498606?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%81%D8%A9%20%D9%88%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D8%AA"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600 transition">
+                            <span>اطلب الخدمة الآن</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خدمة 3: غسيل السجاد -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/90 hover:border-gold-500/60 card-hover relative overflow-hidden">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 text-xl shadow-sm">
+                        <i class="fa-solid fa-rug"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg sm:text-xl font-bold text-navy-900 mb-2">غسيل السجاد والمفروشات</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            تنظيف وغسيل السجاد والموكيت بعناية فائقة لإزالة البقع والأتربة مع الحفاظ التام على جودة الأنسجة وثبات الألوان ورونقها.
+                        </p>
+                        <a href="https://wa.me/201286498606?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%BA%D8%B3%D9%8A%D9%84%20%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600 transition">
+                            <span>اطلب الخدمة الآن</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خدمة 4: التعقيم ورش المبيدات الحشرية -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/90 hover:border-gold-500/60 card-hover relative overflow-hidden">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 text-xl shadow-sm">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg sm:text-xl font-bold text-navy-900 mb-2">التعقيم ورش المبيدات الحشرية</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            خدمات تعقيم شاملة ومكافحة ورش آمن وفعال للحشرات المنزلية لحماية أسرتك ومنزلك بأحدث الأساليب الآمنة.
+                        </p>
+                        <a href="https://wa.me/201286498606?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%82%D9%8A%D9%85%20%D9%88%D8%B1%D8%B4%20%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%AF%D8%A7%D8%AA"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600 transition">
+                            <span>اطلب الخدمة الآن</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم نبذة عنا والخبرات الإدارية -->
+    <section class="bg-navy-900 text-white py-12 sm:py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-navy-800/80 border border-gold-500/30 rounded-3xl p-6 sm:p-10 shadow-xl">
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+                    <div class="space-y-4 max-w-2xl">
+                        <div class="inline-flex items-center gap-2 text-gold-400 font-bold text-sm">
+                            <i class="fa-solid fa-award"></i>
+                            <span>لماذا تختار مكتب SRY؟</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-snug">
+                            إدارة منظمة وخبرة تجمع بين <span class="text-gold-400">الإشراف الميداني</span> والدقة الإدارية
+                        </h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            في <strong class="text-white">مكتب SRY</strong> تحت إدارة <strong class="text-gold-300">أبو سعد</strong>، نؤمن أن جودة الخدمة تبدأ من التنظيم الجيد والمتابعة الدقيقة. نجمع بين الإشراف الميداني الموثوق على أعمال الصيانة والنظافة، والخبرة الإدارية المتخصصة في <strong class="text-white">إدخال البيانات وتصميم شيتات الإكسل (Excel)</strong> لتنظيم الجداول، حصر الأعمال، ومتابعة طلبات العملاء بدقة واحترافية عالية.
+                        </p>
+                    </div>
+
+                    <!-- بطاقة الخبرة الإضافية -->
+                    <div class="w-full md:w-80 bg-navy-950/70 border border-gold-500/30 rounded-2xl p-5 shrink-0">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-file-excel"></i>
+                            </div>
+                            <h4 class="font-bold text-base text-gold-300">خدمات البيانات والإكسل</h4>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
+                            متاح أيضاً تنفيذ وتصميم شيتات الإكسل المنظمة، إدخال البيانات، وإعداد جداول المتابعة والحسابات بدقة وسرعة.
+                        </p>
+                        <a href="https://wa.me/201286498606?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%B3%D8%B9%D8%AF%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D9%83%D8%B3%D9%84%20%D9%88%D8%A5%D8%AF%D8%AE%D8%A7%D9%84%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA"
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>استفسر عن خدمات البيانات</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل السريع ونموذج الطلب عبر واتساب -->
+    <section id="contact" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+        <div class="text-center mb-10">
+            <span class="text-gold-600 font-bold text-xs sm:text-sm">يسعدنا تواصلكم في أي وقت</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">تواصل معنا مباشرة</h3>
+            <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- بطاقات الأرقام المباشرة -->
+            <div class="lg:col-span-5 space-y-4">
+                <!-- بطاقة واتساب -->
+                <a href="https://wa.me/201286498606" target="_blank" rel="noopener noreferrer"
+                   class="block bg-white border border-slate-200 hover:border-emerald-500 rounded-2xl p-5 shadow-sm transition group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white flex items-center justify-center text-2xl transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 font-semibold">تواصل وحجز عبر واتساب</p>
+                            <p class="text-lg font-extrabold text-navy-900 dir-ltr text-right" dir="ltr">0128 649 8606</p>
+                            <span class="text-xs text-emerald-600 font-bold">اضغط لبدء المحادثة فوراً ←</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- بطاقة الاتصال المباشر -->
+                <a href="tel:+201031629636"
+                   class="block bg-white border border-slate-200 hover:border-gold-500 rounded-2xl p-5 shadow-sm transition group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-50 text-gold-600 group-hover:bg-gold-500 group-hover:text-navy-950 flex items-center justify-center text-xl transition">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 font-semibold">اتصال هاتفي مباشر (أبو سعد)</p>
+                            <p class="text-lg font-extrabold text-navy-900 dir-ltr text-right" dir="ltr">0103 162 9636</p>
+                            <span class="text-xs text-gold-600 font-bold">اضغط للاتصال الآن ←</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- بطاقة ضمان الالتزام -->
+                <div class="bg-navy-900 text-slate-200 rounded-2xl p-5 border border-gold-500/20">
+                    <div class="flex items-center gap-2.5 text-gold-400 font-bold text-sm mb-2">
+                        <i class="fa-solid fa-handshake"></i>
+                        <span>التزام ومصداقية تامة</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        نحرص على تلبية طلباتكم بأسرع وقت وبأفضل جودة تليق بثقتكم في مكتب SRY.
+                    </p>
+                </div>
+            </div>
+
+            <!-- نموذج تجهيز طلب سريع للواتساب -->
+            <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                <h4 class="text-lg sm:text-xl font-bold text-navy-900 mb-1">احجز خدمتك في ثوانٍ</h4>
+                <p class="text-xs sm:text-sm text-slate-500 mb-5">اختر الخدمة المطلوبة وسيتم تحويلك مباشرة إلى واتساب برسالة جاهزة.</p>
+
+                <form id="whatsappForm" class="space-y-4">
+                    <div>
+                        <label for="clientName" class="block text-xs sm:text-sm font-bold text-navy-800 mb-1.5">الاسم الكريم</label>
+                        <input type="text" id="clientName" placeholder="مثال: أ / محمد أحمد"
+                               class="w-full bg-cream border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 rounded-xl px-4 py-2.5 text-sm outline-none transition">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="serviceType" class="block text-xs sm:text-sm font-bold text-navy-800 mb-1.5">نوع الخدمة المطلوبة</label>
+                            <select id="serviceType"
+                                    class="w-full bg-cream border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 rounded-xl px-4 py-2.5 text-sm outline-none transition">
+                                <option value="أعمال الصيانة والتشطيبات">أعمال الصيانة والتشطيبات</option>
+                                <option value="النظافة وتنظيف البيوت والشاليهات">النظافة وتنظيف البيوت والشاليهات</option>
+                                <option value="غسيل السجاد والمفروشات">غسيل السجاد والمفروشات</option>
+                                <option value="التعقيم ورش المبيدات الحشرية">التعقيم ورش المبيدات الحشرية</option>
+                                <option value="تصميم شيتات إكسل وإدخال بيانات">تصميم شيتات إكسل وإدخال بيانات</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="clientArea" class="block text-xs sm:text-sm font-bold text-navy-800 mb-1.5">العنوان / المكان (اختياري)</label>
+                            <input type="text" id="clientArea" placeholder="اكتب عنوانك أو مكان الخدمة..."
+                                   class="w-full bg-cream border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 rounded-xl px-4 py-2.5 text-sm outline-none transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="clientNotes" class="block text-xs sm:text-sm font-bold text-navy-800 mb-1.5">تفاصيل إضافية (اختياري)</label>
+                        <textarea id="clientNotes" rows="2" placeholder="اكتب أي تفاصيل أو موعد مناسب للتواصل..."
+                                  class="w-full bg-cream border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 rounded-xl px-4 py-2.5 text-sm outline-none transition"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 shadow-md transition cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>إرسال الطلب الآن عبر واتساب</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-gold-500/20 py-8 px-4 text-center">
+        <div class="max-w-5xl mx-auto space-y-2">
+            <p class="text-white font-bold text-base">مكتب SRY للخدمات العامة وأعمال الصيانة والتشطيبات</p>
+            <p class="text-gold-400 text-sm font-medium">تحت إدارة أبو سعد</p>
+            <p class="text-xs text-slate-500 pt-2">جميع الحقوق محفوظة © 2026</p>
+        </div>
+    </footer>
+
+    <!-- شريط تواصل ثابت أسفل الشاشة للموبايل -->
+    <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-navy-900/95 backdrop-blur-md border-t border-gold-500/30 p-2.5 grid grid-cols-2 gap-2.5 shadow-2xl">
+        <a href="https://wa.me/201286498606" target="_blank" rel="noopener noreferrer"
+           class="bg-emerald-600 text-white font-bold text-sm py-2.5 rounded-xl flex items-center justify-center gap-2 shadow">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>واتساب</span>
+        </a>
+        <a href="tel:+201031629636"
+           class="bg-gold-500 text-navy-950 font-extrabold text-sm py-2.5 rounded-xl flex items-center justify-center gap-2 shadow">
+            <i class="fa-solid fa-phone text-sm"></i>
+            <span>اتصل الآن</span>
+        </a>
+    </div>
+
+    <script>
+        // تجهيز رسالة واتساب تلقائية من النموذج
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            try {
+                const name = document.getElementById('clientName').value.trim();
+                const service = document.getElementById('serviceType').value;
+                const area = document.getElementById('clientArea').value.trim();
+                const notes = document.getElementById('clientNotes').value.trim();
+
+                let message = `السلام عليكم أبو سعد، أرغب في الاستفسار/طلب خدمة من مكتب SRY:\n`;
+                if (name) message += `• الاسم: ${name}\n`;
+                message += `• الخدمة المطلوبة: ${service}\n`;
+                if (area) message += `• المنطقة: ${area}\n`;
+                if (notes) message += `• تفاصيل إضافية: ${notes}\n`;
+
+                const phone = '201286498606';
+                const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+                window.open(url, '_blank', 'noopener,noreferrer');
+            } catch (err) {
+                window.open('https://wa.me/201286498606', '_blank', 'noopener,noreferrer');
+            }
+        });
+    </script>
+</body>
+</html>
